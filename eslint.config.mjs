@@ -7,7 +7,7 @@ export default [
       "**/node_modules/**",
       "**/dist/**",
       "test/cases/*.tmp.js",
-      "src/**/*.js",
+      "src/**/*.js",  // we dont care about linting here for the plugin//
       "test/**/*.js"
     ],
   },
