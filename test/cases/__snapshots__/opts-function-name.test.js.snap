@@ -1,0 +1,13 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`options.functionName the object notation should return translated keys 1`] = `
+{
+  "key": "translated key",
+}
+`;
+
+exports[`options.functionName the string notation should return translated keys 1`] = `
+{
+  "key": "translated key",
+}
+`;
